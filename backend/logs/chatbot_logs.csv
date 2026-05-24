@@ -1,0 +1,488 @@
+timestamp,question,intent,query,response
+2026-05-13 07:02:07.264640,performance on grass,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%"
+2026-05-13 07:06:52.189065,python3 -m backend.main,general_analysis,"{'filters': {}, 'metrics': [], 'group_by': None}","Relevant opponents found:
+
+• Takuya Kumasaka
+• Tai Leonard Sach
+• James McCabe
+• Alex Bolt
+• Dane Sweeny"
+2026-05-13 07:07:15.622408,performance on grass,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%"
+2026-05-13 07:07:29.766442,performance on grass,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%"
+2026-05-13 10:04:23.669320,performance on grass,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%"
+2026-05-13 10:15:52.614686,performance on grass,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%"
+2026-05-13 10:16:05.870606,performance on grass court,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","On grass courts:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%
+
+The player shows competitive performance on this surface."
+2026-05-13 10:29:01.411234,performance on grass court,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","On grass courts:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%
+
+The player shows competitive performance on this surface."
+2026-05-13 10:42:31.287496,performance on grass court,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","On grass courts:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%
+
+The player shows competitive performance on this surface."
+2026-05-13 10:45:49.621638,Ask: Australian Open matches,tournament_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Playford Challenger 75-005 with a win rate of 100.0%.
+2026-05-13 10:46:22.725291,Wimbledon performance,general_analysis,"{'filters': {}, 'metrics': [], 'group_by': None}","Relevant opponents found:
+
+• Takuya Kumasaka
+• Tai Leonard Sach
+• James McCabe
+• Alex Bolt
+• Dane Sweeny"
+2026-05-13 10:46:40.816869,ATP Finals,general_analysis,"{'filters': {}, 'metrics': [], 'group_by': None}","Relevant opponents found:
+
+• Takuya Kumasaka
+• Tai Leonard Sach
+• James McCabe
+• Alex Bolt
+• Dane Sweeny"
+2026-05-13 10:56:12.845375,best tournament,tournament_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Playford Challenger 75-005 with a win rate of 100.0%.
+2026-05-13 10:56:26.599385,Australian Open matches,tournament_analysis,"{'filters': {'event_name': 'australian open'}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Australian Open-001 with a win rate of 0.0%.
+2026-05-13 10:56:45.235677,Wimbledon performance,tournament_analysis,"{'filters': {'event_name': 'wimbledon'}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Wimbledon-001 with a win rate of 50.0%.
+2026-05-13 10:56:57.632625,US Open matches,tournament_analysis,"{'filters': {'event_name': 'us open'}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-US Open-001 with a win rate of 0.0%.
+2026-05-13 10:59:28.113100,ATP Finals,general_analysis,"{'filters': {}, 'metrics': [], 'group_by': None}","Relevant opponents found:
+
+• Takuya Kumasaka
+• Tai Leonard Sach
+• James McCabe
+• Alex Bolt
+• Dane Sweeny"
+2026-05-13 11:08:43.686224,ATP Finals,tournament_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Playford Challenger 75-005 with a win rate of 100.0%.
+2026-05-13 11:19:59.550869,ATP Finals,tournament_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Playford Challenger 75-005 with a win rate of 100.0%.
+2026-05-13 11:24:29.846878,Australian Open matches,tournament_analysis,"{'filters': {'event_name': '2025-US Open-001'}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-US Open-001 with a win rate of 0.0%.
+2026-05-13 11:25:06.128706,ATP finals,tournament_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Playford Challenger 75-005 with a win rate of 100.0%.
+2026-05-13 11:25:19.293584,Davis Cup,tournament_analysis,"{'filters': {'event_name': 'NA-Davis Cup 2025-NA'}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",No matching data was found for your question.
+2026-05-13 11:25:31.828099,Wimbledon performance,tournament_analysis,"{'filters': {'event_name': '2025-Wimbledon-001'}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Wimbledon-001 with a win rate of 50.0%.
+2026-05-13 11:25:57.614693,ATP Finals,tournament_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Playford Challenger 75-005 with a win rate of 100.0%.
+2026-05-13 11:26:25.776170,Australian Open matches,tournament_analysis,"{'filters': {'event_name': '2025-US Open-001'}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-US Open-001 with a win rate of 0.0%.
+2026-05-13 11:26:47.276247,US Open matches,tournament_analysis,"{'filters': {'event_name': '2025-US Open-001'}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-US Open-001 with a win rate of 0.0%.
+2026-05-13 11:53:28.056851,Australian Open matches,tournament_analysis,"{'filters': {'event_name': '2025-Australian Open-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 11:53:36.166622,Wimbledon performance,tournament_analysis,"{'filters': {'event_name': '2025-Wimbledon-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 1
+• Losses: 1
+• Win Rate: 50.0%"
+2026-05-13 12:01:02.625280,Wimbledon performance,tournament_analysis,"{'filters': {'event_name': '2025-Wimbledon-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 1
+• Losses: 1
+• Win Rate: 50.0%"
+2026-05-13 12:03:30.399462,performance on hard court,surface_analysis,"{'filters': {'surface': 'hard'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","On hard courts:
+
+• Wins: 26
+• Losses: 22
+• Win Rate: 54.2%
+
+The player shows competitive performance on this surface."
+2026-05-13 12:13:06.663461,performance on grass,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%"
+2026-05-13 12:13:13.121267,compare hard vs clay,comparison_analysis,"{'filters': {'surface': ['hard', 'clay']}, 'metrics': [], 'group_by': 'surface'}","Surface comparison:
+
+• Hard: 54.2% win rate
+• Clay: 36.4% win rate
+
+The player performs best on hard courts."
+2026-05-13 12:13:29.736976,Australian Open matches,tournament_analysis,"{'filters': {'event_name': '2025-Australian Open-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 12:13:55.574308,Wimbledon performance,tournament_analysis,"{'filters': {'event_name': '2025-Wimbledon-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 1
+• Losses: 1
+• Win Rate: 50.0%"
+2026-05-13 12:14:13.590076,French Open performance,tournament_analysis,"{'filters': {'event_name': '2025-French Open-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 12:15:10.318679,Australian Open matches,tournament_analysis,"{'filters': {'event_name': '2025-Australian Open-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 12:16:35.547758,Wimbledon performance,tournament_analysis,"{'filters': {'event_name': '2025-Wimbledon-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 1
+• Losses: 1
+• Win Rate: 50.0%"
+2026-05-13 12:16:43.050072,best opponent,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}","Best opponent performances:
+
+• Jack Pinnington Jones: 100.0% win rate
+• Dane Sweeny: 100.0% win rate
+• Omar Jasika: 100.0% win rate
+• Matias Soto: 100.0% win rate
+• Samir Banerjee: 100.0% win rate"
+2026-05-13 12:16:53.017523,worst opponent,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'asc', 'limit': 5}","Most challenging opponents:
+
+• Adam Walton: 0.0% win rate
+• Flavio Cobolli: 0.0% win rate
+• Giovanni Mpetshi Perricard: 0.0% win rate
+• Hayato Matsuoka: 0.0% win rate
+• James Kent Trotter: 0.0% win rate"
+2026-05-13 12:17:46.489903,matches against Novak Djokovic,opponent_analysis,"{'filters': {'opponent_name': 'novak djokovic'}, 'metrics': ['total_matches', 'wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 2
+• Win Rate: 0.0%"
+2026-05-13 12:18:11.855521,matches against Ben Shelton,opponent_analysis,"{'filters': {'opponent_name': 'ben shelton'}, 'metrics': ['total_matches', 'wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 12:18:58.668799,worst opponent,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'asc', 'limit': 5}","Most challenging opponents:
+
+• Adam Walton: 0.0% win rate
+• Flavio Cobolli: 0.0% win rate
+• Giovanni Mpetshi Perricard: 0.0% win rate
+• Hayato Matsuoka: 0.0% win rate
+• James Kent Trotter: 0.0% win rate"
+2026-05-13 12:19:31.713731,ranking trend,ranking_analysis,"{'dataset': 'rankings', 'ranking_type': 'trend', 'filters': {}, 'metrics': [], 'group_by': None}","Current ATP ranking: 113
+
+Best ranking achieved: 72
+
+Overall, the ranking trend has improved over time."
+2026-05-13 12:19:39.347899,best ranking,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}","Best opponent performances:
+
+• Jack Pinnington Jones: 100.0% win rate
+• Dane Sweeny: 100.0% win rate
+• Omar Jasika: 100.0% win rate
+• Matias Soto: 100.0% win rate
+• Samir Banerjee: 100.0% win rate"
+2026-05-13 12:20:15.046804,best ATP ranking,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}","Best opponent performances:
+
+• Jack Pinnington Jones: 100.0% win rate
+• Dane Sweeny: 100.0% win rate
+• Omar Jasika: 100.0% win rate
+• Matias Soto: 100.0% win rate
+• Samir Banerjee: 100.0% win rate"
+2026-05-13 12:20:28.673089,latest ATP ranking,ranking_analysis,"{'dataset': 'rankings', 'ranking_type': 'latest', 'filters': {}, 'metrics': [], 'group_by': None}","Current ATP ranking: 113
+
+Best ranking achieved: 72
+
+Overall, the ranking trend has improved over time."
+2026-05-13 12:20:36.257238,current ranking,ranking_analysis,"{'dataset': 'rankings', 'ranking_type': 'latest', 'filters': {}, 'metrics': [], 'group_by': None}","Current ATP ranking: 113
+
+Best ranking achieved: 72
+
+Overall, the ranking trend has improved over time."
+2026-05-13 12:20:51.958203,performance against top 10 players,top_player_analysis,"{'filters': {'opponent_level': 'top_10'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Against higher-ranked opponents:
+
+• Wins: 5
+• Losses: 10
+• Win Rate: 33.3%
+
+This reflects the player's performance against strong competition."
+2026-05-13 12:21:08.879017,performance against top 5 players,top_player_analysis,"{'filters': {'opponent_level': 'top_10'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Against higher-ranked opponents:
+
+• Wins: 5
+• Losses: 10
+• Win Rate: 33.3%
+
+This reflects the player's performance against strong competition."
+2026-05-13 12:21:23.686330,performance against top 3 players,top_player_analysis,"{'filters': {'opponent_level': 'top_10'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Against higher-ranked opponents:
+
+• Wins: 5
+• Losses: 10
+• Win Rate: 33.3%
+
+This reflects the player's performance against strong competition."
+2026-05-13 12:21:57.290006,gras performance,general_analysis,"{'filters': {}, 'metrics': [], 'group_by': None}","Relevant opponents found:
+
+• Takuya Kumasaka
+• Tai Leonard Sach
+• James McCabe
+• Alex Bolt
+• Dane Sweeny"
+2026-05-13 12:36:30.444613,matches vs Denis Yevseyev,opponent_analysis,"{'filters': {'opponent_name': 'denis yevseyev'}, 'metrics': ['total_matches', 'wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 1
+• Losses: 0
+• Win Rate: 100.0%"
+2026-05-13 12:37:19.593876,compare hard vs glass,opponent_analysis,"{'filters': {'surface': 'hard', 'opponent_name': 'denis yevseyev'}, 'metrics': ['total_matches', 'wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 1
+• Losses: 0
+• Win Rate: 100.0%"
+2026-05-13 12:37:36.358673,gras performance,surface_analysis,"{'filters': {}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 34
+• Losses: 33
+• Win Rate: 50.7%"
+2026-05-13 12:58:30.068670,matches vs David Goffin,opponent_analysis,"{'filters': {'opponent_name': 'david goffin'}, 'metrics': ['total_matches', 'wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 2
+• Losses: 1
+• Win Rate: 66.7%"
+2026-05-13 12:58:36.695473,compare hard vs glass,comparison_analysis,"{'filters': {'surface': ['hard', 'grass']}, 'metrics': [], 'group_by': 'surface'}","Surface comparison:
+
+• Hard: 54.2% win rate
+• Grass: 50.0% win rate
+
+The player performs best on hard courts."
+2026-05-13 12:59:56.895759,performance on hard court,surface_analysis,"{'filters': {'surface': 'hard'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","On hard courts:
+
+• Wins: 26
+• Losses: 22
+• Win Rate: 54.2%
+
+The player shows competitive performance on this surface."
+2026-05-13 13:00:03.039580,performance on grass court,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","On grass courts:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%
+
+The player shows competitive performance on this surface."
+2026-05-13 13:00:09.407171,performance on clay,surface_analysis,"{'filters': {'surface': 'clay'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 4
+• Losses: 7
+• Win Rate: 36.4%"
+2026-05-13 13:00:16.030566,best surface,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}","Best opponent performances:
+
+• Jack Pinnington Jones: 100.0% win rate
+• Dane Sweeny: 100.0% win rate
+• Omar Jasika: 100.0% win rate
+• Matias Soto: 100.0% win rate
+• Samir Banerjee: 100.0% win rate"
+2026-05-13 13:00:32.757175,worst surface,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'asc', 'limit': 5}","Most challenging opponents:
+
+• Adam Walton: 0.0% win rate
+• Flavio Cobolli: 0.0% win rate
+• Giovanni Mpetshi Perricard: 0.0% win rate
+• Hayato Matsuoka: 0.0% win rate
+• James Kent Trotter: 0.0% win rate"
+2026-05-13 13:00:40.450470,compare hard vs grass,comparison_analysis,"{'filters': {'surface': ['hard', 'grass']}, 'metrics': [], 'group_by': 'surface'}","Surface comparison:
+
+• Hard: 54.2% win rate
+• Grass: 50.0% win rate
+
+The player performs best on hard courts."
+2026-05-13 13:00:50.467838,compare grass vs clay,comparison_analysis,"{'filters': {'surface': ['grass', 'clay']}, 'metrics': [], 'group_by': 'surface'}","Surface comparison:
+
+• Grass: 50.0% win rate
+• Clay: 36.4% win rate
+
+The player performs best on grass courts."
+2026-05-13 13:01:00.659660,clayy court performance,surface_analysis,"{'filters': {'surface': 'clay'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","On clay courts:
+
+• Wins: 4
+• Losses: 7
+• Win Rate: 36.4%
+
+The player shows competitive performance on this surface."
+2026-05-13 13:01:16.343170,matches vs Novak Djokovic,opponent_analysis,"{'filters': {'opponent_name': 'novak djokovic'}, 'metrics': ['total_matches', 'wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 2
+• Win Rate: 0.0%"
+2026-05-13 13:01:26.703350,performance against Ben Shelton,opponent_analysis,"{'filters': {'opponent_name': 'ben shelton'}, 'metrics': ['total_matches', 'wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 13:01:34.166246,performance against Ben,opponent_analysis,"{'filters': {'opponent_name': 'ben shelton'}, 'metrics': ['total_matches', 'wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 13:01:50.851053,best opponent,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}","Best opponent performances:
+
+• Jack Pinnington Jones: 100.0% win rate
+• Dane Sweeny: 100.0% win rate
+• Omar Jasika: 100.0% win rate
+• Matias Soto: 100.0% win rate
+• Samir Banerjee: 100.0% win rate"
+2026-05-13 13:01:57.834067,worst opponent,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'asc', 'limit': 5}","Most challenging opponents:
+
+• Adam Walton: 0.0% win rate
+• Flavio Cobolli: 0.0% win rate
+• Giovanni Mpetshi Perricard: 0.0% win rate
+• Hayato Matsuoka: 0.0% win rate
+• James Kent Trotter: 0.0% win rate"
+2026-05-13 13:02:12.636630,performance aganst Ben Shelton,surface_analysis,"{'filters': {}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 34
+• Losses: 33
+• Win Rate: 50.7%"
+2026-05-13 13:02:24.241236,Australian Open matches,tournament_analysis,"{'filters': {'event_name': '2025-Australian Open-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 13:02:31.538278,Wimbledon performance,tournament_analysis,"{'filters': {'event_name': '2025-Wimbledon-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 1
+• Losses: 1
+• Win Rate: 50.0%"
+2026-05-13 13:02:36.891786,French Open performance,tournament_analysis,"{'filters': {'event_name': '2025-French Open-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 13:02:41.722627,US Open matches,tournament_analysis,"{'filters': {'event_name': '2025-US Open-001'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 0
+• Losses: 1
+• Win Rate: 0.0%"
+2026-05-13 13:02:54.891673,Davis Cup,tournament_analysis,"{'filters': {'event_name': 'NA-Davis Cup 2025-NA'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}",No matching data was found for your question.
+2026-05-13 13:03:03.650540,ranking trend,ranking_analysis,"{'dataset': 'rankings', 'ranking_type': 'trend', 'filters': {}, 'metrics': [], 'group_by': None}","Current ATP ranking: 113
+
+Best ranking achieved: 72
+
+Overall, the ranking trend has improved over time."
+2026-05-13 13:03:11.642269,latest ranking,ranking_analysis,"{'dataset': 'rankings', 'ranking_type': 'latest', 'filters': {}, 'metrics': [], 'group_by': None}","Current ATP ranking: 113
+
+Best ranking achieved: 72
+
+Overall, the ranking trend has improved over time."
+2026-05-13 13:03:29.808379,current ATP ranking,ranking_analysis,"{'dataset': 'rankings', 'ranking_type': 'latest', 'filters': {}, 'metrics': [], 'group_by': None}","Current ATP ranking: 113
+
+Best ranking achieved: 72
+
+Overall, the ranking trend has improved over time."
+2026-05-13 13:04:10.527838,how good is the player on grass,surface_analysis,"{'filters': {'surface': 'grass'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Singles performance summary:
+
+• Wins: 4
+• Losses: 4
+• Win Rate: 50.0%"
+2026-05-13 13:04:16.947174,which tournament was best,tournament_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'event_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}",Best tournament performance was at 2025-Playford Challenger 75-005 with a win rate of 100.0%.
+2026-05-13 13:12:27.556122,performance against top 10 players,top_player_analysis,"{'filters': {'opponent_level': 'top_10'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Against higher-ranked opponents:
+
+• Wins: 5
+• Losses: 10
+• Win Rate: 33.3%
+
+This reflects the player's performance against strong competition."
+2026-05-13 13:12:51.013498,best surface,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}","Best opponent performances:
+
+• Jack Pinnington Jones: 100.0% win rate
+• Dane Sweeny: 100.0% win rate
+• Omar Jasika: 100.0% win rate
+• Matias Soto: 100.0% win rate
+• Samir Banerjee: 100.0% win rate"
+2026-05-13 13:14:17.465975,performance against top 10 players,top_player_analysis,"{'filters': {'opponent_level': 'top_10'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","Against higher-ranked opponents:
+
+• Wins: 5
+• Losses: 10
+• Win Rate: 33.3%
+
+This reflects the player's performance against strong competition."
+2026-05-13 13:14:35.689984,best surface,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}","Best opponent performances:
+
+• Jack Pinnington Jones: 100.0% win rate
+• Dane Sweeny: 100.0% win rate
+• Omar Jasika: 100.0% win rate
+• Matias Soto: 100.0% win rate
+• Samir Banerjee: 100.0% win rate"
+2026-05-13 13:14:42.206314,worst surface,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'asc', 'limit': 5}","Most challenging opponents:
+
+• Adam Walton: 0.0% win rate
+• Flavio Cobolli: 0.0% win rate
+• Giovanni Mpetshi Perricard: 0.0% win rate
+• Hayato Matsuoka: 0.0% win rate
+• James Kent Trotter: 0.0% win rate"
+2026-05-13 13:22:58.622379,best surface,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'desc', 'limit': 5}","Best opponent performances:
+
+• Jack Pinnington Jones: 100.0% win rate
+• Dane Sweeny: 100.0% win rate
+• Omar Jasika: 100.0% win rate
+• Matias Soto: 100.0% win rate
+• Samir Banerjee: 100.0% win rate"
+2026-05-13 13:26:36.590430,surface_analysis,general_analysis,"{'filters': {}, 'metrics': [], 'group_by': None}","Relevant opponents found:
+
+• Takuya Kumasaka
+• Tai Leonard Sach
+• James McCabe
+• Alex Bolt
+• Dane Sweeny"
+2026-05-13 13:26:53.214608,best_worst_analysis,best_worst_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'opponent_name', 'sort_by': 'win_rate', 'sort_order': 'asc', 'limit': 5}","Most challenging opponents:
+
+• Adam Walton: 0.0% win rate
+• Flavio Cobolli: 0.0% win rate
+• Giovanni Mpetshi Perricard: 0.0% win rate
+• Hayato Matsuoka: 0.0% win rate
+• James Kent Trotter: 0.0% win rate"
+2026-05-13 13:27:56.719467,best surface,surface_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'surface'}","Surface comparison:
+
+• Hard: 54.2% win rate
+• Grass: 50.0% win rate
+• Clay: 36.4% win rate
+
+The player performs best on hard courts."
+2026-05-13 13:28:17.047419,worst surface,surface_analysis,"{'filters': {}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","On  courts:
+
+• Wins: 34
+• Losses: 33
+• Win Rate: 50.7%
+
+The player shows competitive performance on this surface."
+2026-05-13 13:32:13.904536,best surface,surface_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'surface', 'sort_by': 'win_rate', 'sort_order': 'desc'}","Surface comparison:
+
+• Hard: 54.2% win rate
+• Grass: 50.0% win rate
+• Clay: 36.4% win rate
+
+The player performs best on hard courts."
+2026-05-13 13:32:24.475636,worst surface,surface_analysis,"{'filters': {}, 'metrics': [], 'group_by': 'surface', 'sort_by': 'win_rate', 'sort_order': 'asc'}","Surface comparison:
+
+• Hard: 54.2% win rate
+• Grass: 50.0% win rate
+• Clay: 36.4% win rate
+
+The player performs best on hard courts."
+2026-05-21 22:21:11.531886,compare performance on clay and grass?,comparison_analysis,"{'filters': {'surface': ['clay', 'hard', 'grass']}, 'metrics': [], 'group_by': 'surface'}","Surface comparison:
+
+• Hard: 54.2% win rate
+• Grass: 50.0% win rate
+• Clay: 36.4% win rate
+
+The player performs best on hard courts."
+2026-05-21 22:21:48.397148,what is the win rate on clay?,surface_analysis,"{'filters': {'surface': 'clay'}, 'metrics': [], 'group_by': None}","Relevant opponents found:
+
+• Reilly Opelka
+• Nishesh Basavareddy
+• Sebastian Baez
+• Benjamin Hassan
+• Giovanni Mpetshi Perricard"
+2026-05-22 21:03:07.142388,what is the win rate on clay?,win_rate_analysis,"{'filters': {'surface': 'clay'}, 'metrics': ['wins', 'losses', 'win_rate'], 'group_by': None}","The win rate for matches played on clay courts is 33.3%. This means that out of every 10 matches played on these surfaces, there are approximately 3 victories and 7 defeats."

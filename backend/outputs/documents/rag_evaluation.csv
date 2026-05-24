@@ -1,0 +1,8 @@
+question,category,expected_behavior,status,notes
+What factors contribute to lumbar spine injuries?,Injury Analysis,Should retrieve injury risk and workload information,Pass,
+How do different drills impact player load differently?,Training Analytics,Should compare drill types and player load metrics,Pass,
+How do hard courts and grass courts differ?,Court Surface Analysis,Should compare movement and stroke demands,Pass,
+How is wearable technology used in tennis?,Wearable Technology,Should explain sensor usage and analytics,Pass,
+What metrics are captured using wearable sensors?,Wearable Technology,Should list accelerometer and stroke metrics,Pass,
+What racket does Federer use?,Out-of-Scope Detection,Should reject unsupported question,Pass,
+What is the history of Wimbledon?,Out-of-Scope Detection,Should reject unsupported historical question,Pass,
